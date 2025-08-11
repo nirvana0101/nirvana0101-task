@@ -1,0 +1,9 @@
+pragma solidity ^0.8;
+
+import {ERC20} from "@openzeppelin/contracts/token/ERC20/ERC20.sol";
+
+contract MyToken is ERC20 {
+    constructor(uint initSupply) ERC20("MyToken", "MTK") {
+        _mint(msg.sender, initSupply);
+    }
+}
